@@ -24,3 +24,11 @@ jobs:
         with: { path: app }
       - id: p
         uses: actions/deploy-pages@v4
+      - name: Veröffentlichte App prüfen
+        run: |
+          cd app
+          for f in index.html manifest.webmanifest sw.js app.js icons/apple-touch-icon.png data/meta.json data/index.json data/preise.json; do
+            for i in 1 2 3 4 5 6; do curl -sSfL "$URL$f?t=$GITHUB_RUN_ID-$i" -o /tmp/f && cmp -s /tmp/f "$f" && echo "ok $f" && continue 2; sleep 15; done
+            echo "::error::$f ist nicht wie erwartet erreichbar"; exit 1
+          done
+        env: { URL: '${{ steps.p.outputs.page_url }}' }
