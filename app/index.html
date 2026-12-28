@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>FoodCheck</title>
+<meta name="claude:search" content="FoodCheck ist eine deutschsprachige App zum Vergleichen von Lebensmitteln. Man sucht oder scannt ein Produkt, sieht eine Bewertung von 0 bis 100 mit Begründung, bessere Alternativen, Bestenlisten je Supermarkt und einen direkten Produktvergleich. Dunkelgrüne Kopfzeile, Produktfotos und farbige Punktefelder. Auch: Barcode-Scanner, Ernährungs-App, Lebensmittel-Check.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Lebensmittel vergleichen, Zutaten verstehen, bessere Alternativen finden.">
+<meta name="theme-color" content="#1d4633">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="FoodCheck">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="view" tabindex="-1"><section class="top"><h1 class="logo">FoodCheck</h1><p class="claim">Iss das Bessere.</p></section><p class="load" id="boot">Produktdatenbank wird geladen …</p></main>
+<div id="cmpbar" hidden></div>
+<nav id="nav" aria-label="Hauptnavigation"></nav>
+<div id="toast" role="status" aria-live="polite"></div>
+<dialog id="sheet"></dialog>
+<script type="module" src="app.js"></script>
+</body>
+</html>

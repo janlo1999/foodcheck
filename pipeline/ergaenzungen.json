@@ -1,0 +1,343 @@
+{
+ "4104420261068": {
+  "st": [
+   "alnatura"
+  ],
+  "i": "Dinkelvollkornmehl",
+  "al": [
+   "gluten"
+  ],
+  "quelle": "https://www.alnatura.de/produkte/dinkel-vollkorn-spaghetti-131426",
+  "geprueft": "2026-11-25"
+ },
+ "4104420012554": {
+  "st": [
+   "alnatura",
+   "rewe"
+  ]
+ },
+ "4104420260290": {
+  "st": [
+   "alnatura"
+  ]
+ },
+ "4104420218574": {
+  "st": [
+   "alnatura"
+  ]
+ },
+ "4104420236974": {
+  "st": [
+   "alnatura"
+  ]
+ },
+ "4311501120378": {
+  "st": [
+   "edeka"
+  ]
+ },
+ "8018759000198": {
+  "st": [
+   "alnatura"
+  ],
+  "i": "Tomaten 99,5 %, Basilikum 0,5 %",
+  "al": [],
+  "quelle": "https://www.alnatura.de/produkte/tomatensauce-mit-basilikum-116073",
+  "geprueft": "2026-11-25",
+  "n": "Tomatensauce mit Basilikum"
+ },
+ "4070308125459": {
+  "st": [
+   "rewe"
+  ],
+  "i": "Vollmilch, pasteurisiert, teilhomogenisiert",
+  "al": [
+   "milk"
+  ],
+  "quelle": "https://www.rewe.de/shop/p/rewe-bio-frische-vollmilch-3-8-1l/7339448",
+  "geprueft": "2026-11-25"
+ },
+ "4337256781510": {
+  "st": [
+   "rewe"
+  ]
+ },
+ "4337256112925": {
+  "st": [
+   "rewe"
+  ]
+ },
+ "4012359110107": {
+  "st": [
+   "rewe"
+  ]
+ },
+ "4070765023077": {
+  "st": [
+   "dm"
+  ]
+ },
+ "4058172716232": {
+  "st": [
+   "dm"
+  ]
+ },
+ "4070765055832": {
+  "st": [
+   "dm"
+  ]
+ },
+ "4066447123135": {
+  "st": [
+   "dm"
+  ]
+ },
+ "4067796251999": {
+  "st": [
+   "dm"
+  ]
+ },
+ "4070765055818": {
+  "st": [
+   "dm"
+  ],
+  "n": "Haferflocken Feinblatt"
+ },
+ "4104420115767": {
+  "st": [
+   "alnatura"
+  ]
+ },
+ "4311501095355": {
+  "st": [
+   "edeka"
+  ]
+ },
+ "4337256538596": {
+  "st": [
+   "rewe"
+  ]
+ },
+ "4068134162939": {
+  "st": [
+   "rossmann"
+  ],
+  "i": "Bio-Hafervollkornflocken",
+  "al": [
+   "gluten"
+  ],
+  "quelle": "https://www.rossmann.de/de/lebensmittel-enerbio-haferflocken-kleinblatt/p/4068134162939",
+  "geprueft": "2026-11-25",
+  "salt": 0.01
+ },
+ "4067796252019": {
+  "st": [
+   "dm"
+  ]
+ },
+ "4104420013308": {
+  "st": [
+   "alnatura"
+  ]
+ },
+ "40045580": {
+  "st": [
+   "alnatura"
+  ],
+  "i": "Sonnenblumenöl, Basilikum 34 %, Cashews 5 %, Pecorino 4,5 %, Kartoffelflocken, natives Olivenöl extra, Zitronensaft, Meersalz, Knoblauch",
+  "al": [
+   "milk",
+   "nuts"
+  ],
+  "quelle": "https://www.alnatura.de/produkte/pesto-alla-genovese-127353",
+  "geprueft": "2026-11-25",
+  "n": "Pesto alla Genovese"
+ },
+ "4311501120347": {
+  "st": [
+   "edeka"
+  ],
+  "i": "Hartweizengrieß",
+  "al": [
+   "gluten"
+  ],
+  "quelle": "https://www.edeka.de/sortiment/4311501120347/",
+  "geprueft": "2026-11-25",
+  "salt": 0.01,
+  "n": "Bio Spaghetti",
+  "sub": "nudeln"
+ },
+ "4006040154105": {},
+ "4066447887815": {
+  "st": [
+   "dm"
+  ]
+ },
+ "4104420260252": {
+  "st": [
+   "alnatura"
+  ],
+  "n": "Himalaya Basmatireis",
+  "sub": "reis",
+  "i": "Basmatireis",
+  "al": [],
+  "quelle": "https://www.alnatura.de/produkte/himalaya-basmatireis-139926",
+  "geprueft": "2026-11-25"
+ },
+ "4066447672688": {
+  "st": [
+   "dm"
+  ]
+ },
+ "8018759000341": {
+  "st": [
+   "dm"
+  ]
+ },
+ "4337256505871": {
+  "st": [
+   "rewe"
+  ]
+ },
+ "4066447671278": {
+  "st": [
+   "dm"
+  ]
+ },
+ "4250073463615": {
+  "st": [
+   "rewe"
+  ]
+ },
+ "4070765055573": {
+  "st": [
+   "dm"
+  ]
+ },
+ "4067796000283": {
+  "st": [
+   "dm"
+  ]
+ },
+ "4070765055863": {
+  "st": [
+   "dm"
+  ]
+ },
+ "4311501036976": {
+  "st": [
+   "edeka"
+  ]
+ },
+ "4337256377331": {
+  "st": [
+   "rewe"
+  ],
+  "n": "Naturland Tomatensauce Kräuter"
+ },
+ "8076809529419": {
+  "n": "Spaghetti Integrale (Vollkorn)"
+ },
+ "8076802085981": {},
+ "4311501344675": {
+  "st": [
+   "edeka"
+  ],
+  "i": "Hartweizengrieß",
+  "al": [
+   "gluten"
+  ],
+  "quelle": "https://www.edeka.de/sortiment/4311501344675/",
+  "geprueft": "2026-11-25",
+  "n": "Herzstücke Spaghetti"
+ },
+ "4311596410644": {
+  "st": [
+   "edeka"
+  ]
+ },
+ "4337256677738": {
+  "st": [
+   "rewe"
+  ]
+ },
+ "8013367026509": {
+  "st": [
+   "rewe"
+  ]
+ },
+ "4337256997126": {
+  "st": [
+   "rewe"
+  ]
+ },
+ "4337256201667": {
+  "st": [
+   "rewe"
+  ]
+ },
+ "8076809513388": {},
+ "4311501103180": {
+  "st": [
+   "edeka"
+  ]
+ },
+ "8076809513722": {},
+ "8076809513746": {},
+ "5053827206907": {
+  "st": [
+   "rewe"
+  ]
+ },
+ "4104420227620": {
+  "st": [
+   "rewe"
+  ]
+ },
+ "4104420213470": {
+  "st": [
+   "alnatura"
+  ]
+ },
+ "4061459034844": {
+  "st": [
+   "aldi-sued"
+  ]
+ },
+ "4061461781811": {
+  "st": [
+   "aldi-sued"
+  ],
+  "n": "Bio-Pesto alla Genovese"
+ },
+ "4337256795814": {
+  "st": [
+   "rewe"
+  ]
+ },
+ "4066447887761": {
+  "st": [
+   "dm"
+  ]
+ },
+ "4066447887747": {
+  "st": [
+   "dm"
+  ]
+ },
+ "4067796061901": {
+  "st": [
+   "dm"
+  ]
+ },
+ "4068134093660": {
+  "st": [
+   "rossmann"
+  ]
+ },
+ "4305615943831": {
+  "st": [
+   "rossmann"
+  ]
+ }
+}

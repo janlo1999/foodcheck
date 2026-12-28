@@ -1,0 +1,309 @@
+{
+ "cats": [
+  "brot",
+  "nudeln",
+  "reis",
+  "pesto",
+  "tomatensossen",
+  "tomaten",
+  "fertig",
+  "milch",
+  "joghurt",
+  "kaese",
+  "fleisch",
+  "fisch",
+  "veggie",
+  "muesli",
+  "hafer",
+  "snacks",
+  "nuesse",
+  "suess",
+  "protein",
+  "getraenke",
+  "oele",
+  "aufstriche",
+  "saucen",
+  "tk"
+ ],
+ "subs": [
+  "pesto-gruen",
+  "pesto-rot",
+  "pesto",
+  "proteinriegel",
+  "proteinpulver",
+  "proteindrink",
+  "proteinpudding",
+  "haferflocken",
+  "porridge",
+  "eis",
+  "tk-pizza",
+  "tk-kartoffel",
+  "tk-gemuese",
+  "tk-obst",
+  "tk-fisch",
+  "tk-gericht",
+  "tk-backware",
+  "pflanzendrink-hafer",
+  "pflanzendrink-soja",
+  "pflanzendrink",
+  "pflanzenjoghurt",
+  "pflanzenkaese",
+  "pflanzensahne",
+  "tofu",
+  "veggie-wurst",
+  "veggie-fleisch",
+  "nussmus",
+  "nougatcreme",
+  "marmelade",
+  "honig",
+  "hummus",
+  "herzhaft",
+  "wasser",
+  "eistee",
+  "cola",
+  "energy",
+  "smoothie",
+  "nektar",
+  "saft",
+  "schorle",
+  "limo",
+  "olivenoel",
+  "rapsoel",
+  "oel",
+  "butter",
+  "margarine",
+  "skyr",
+  "quark",
+  "joghurt-natur",
+  "joghurt-frucht",
+  "dessert",
+  "milch-voll",
+  "milch-fettarm",
+  "milchdrink",
+  "sahne",
+  "frischkaese",
+  "koernig",
+  "mozzarella",
+  "feta",
+  "weichkaese",
+  "hartkaese",
+  "schmelzkaese",
+  "schnittkaese",
+  "thunfisch",
+  "lachs",
+  "hering",
+  "fisch",
+  "schinken",
+  "salami",
+  "gefluegel",
+  "wurst",
+  "fleisch",
+  "passata",
+  "tomatensosse",
+  "tomatenkonserve",
+  "tomatenmark",
+  "huelsenfruechte",
+  "gemuesekonserve",
+  "ketchup",
+  "mayo",
+  "senf",
+  "chips",
+  "muesliriegel",
+  "nussmix",
+  "trockenobst",
+  "cracker",
+  "waffeln",
+  "muesli-knusper",
+  "muesli",
+  "cerealien",
+  "toast",
+  "knaecke",
+  "broetchen",
+  "wrap",
+  "brot",
+  "nudelgericht",
+  "suppe",
+  "pizza",
+  "nudeln-vollkorn",
+  "nudeln-protein",
+  "nudeln-gefuellt",
+  "frisch",
+  "nudeln",
+  "reis-vollkorn",
+  "reis",
+  "getreide",
+  "salat",
+  "gericht",
+  "schoko-zartbitter",
+  "schoko",
+  "schokoriegel",
+  "fruchtgummi",
+  "keks",
+  "kuchen",
+  "sosse",
+  "gefluegel-roh",
+  "fleisch-roh",
+  "saaten",
+  "saft-sauer",
+  "wasser-aroma"
+ ],
+ "rets": [
+  "rewe",
+  "edeka",
+  "aldi-sued",
+  "aldi-nord",
+  "lidl",
+  "kaufland",
+  "dm",
+  "rossmann",
+  "alnatura",
+  "netto",
+  "penny",
+  "globus",
+  "norma",
+  "aldi"
+ ],
+ "n": 34051,
+ "scan": 35797,
+ "stand": "2026-12-24",
+ "v": "f144fcc461-d50e4d",
+ "bilder": 4994,
+ "swaps": [
+  {
+   "a": "5053827199568",
+   "b": "4069365921067",
+   "sub": "cerealien",
+   "why": [
+    "ohne zugesetzten Zucker",
+    "ohne Palmöl"
+   ]
+  },
+  {
+   "a": "5449000000439",
+   "b": "4058172917950",
+   "sub": "cola",
+   "why": [
+    "26 % weniger Zucker (8,3 statt 11,2 g)",
+    "keine Zusatzstoffe der Stufe „Beachten“"
+   ]
+  },
+  {
+   "a": "20022464",
+   "b": "4044889004106",
+   "sub": "schoko-zartbitter",
+   "why": [
+    "ohne zugesetzten Zucker",
+    "mehr Ballaststoffe (15 statt 12,6 g)"
+   ]
+  },
+  {
+   "a": "8801073211667",
+   "b": "4075600058634",
+   "sub": "nudelgericht",
+   "why": [
+    "ohne zugesetzten Zucker",
+    "60 % weniger Salz (1,4 statt 3,5 g)"
+   ]
+  },
+  {
+   "a": "20337179",
+   "b": "4058172925146",
+   "sub": "dessert",
+   "why": [
+    "ohne zugesetzten Zucker",
+    "keine Zusatzstoffe der Stufe „Beachten“"
+   ]
+  },
+  {
+   "a": "4006040007999",
+   "b": "4260737540248",
+   "sub": "nougatcreme",
+   "why": [
+    "ohne zugesetzten Zucker",
+    "ohne Palmöl"
+   ]
+  },
+  {
+   "a": "8000500217078",
+   "b": "4011800593810",
+   "sub": "muesliriegel",
+   "why": [
+    "ohne zugesetzten Zucker",
+    "ohne Palmöl"
+   ]
+  },
+  {
+   "a": "3045140105502",
+   "b": "42400707",
+   "sub": "schoko",
+   "why": [
+    "64 % weniger Zucker (20 statt 55 g)",
+    "93 % weniger Salz (0,02 statt 0,28 g)"
+   ]
+  },
+  {
+   "a": "5410041066005",
+   "b": "4066447584073",
+   "sub": "cracker",
+   "why": [
+    "ohne zugesetzten Zucker",
+    "ohne Palmöl"
+   ]
+  },
+  {
+   "a": "8000500309469",
+   "b": "4056489204060",
+   "sub": "schokoriegel",
+   "why": [
+    "ohne zugesetzten Zucker",
+    "ohne Palmöl"
+   ]
+  },
+  {
+   "a": "4056489182528",
+   "b": "4066659000217",
+   "sub": "kuchen",
+   "why": [
+    "42 % weniger Zucker (16 statt 27,5 g)",
+    "mehr Ballaststoffe (2,9 statt 1 g)"
+   ]
+  },
+  {
+   "a": "4056489126751",
+   "b": "4061458235396",
+   "sub": "limo",
+   "why": [
+    "ohne zugesetzten Zucker",
+    "ohne zugesetztes Aroma"
+   ]
+  },
+  {
+   "a": "29064373",
+   "b": "4056489814771",
+   "sub": "joghurt-frucht",
+   "why": [
+    "ohne zugesetzten Zucker",
+    "ohne Palmöl"
+   ]
+  },
+  {
+   "a": "4000281262506",
+   "b": "20724696",
+   "sub": "nussmix",
+   "why": [
+    "ohne zugesetzten Zucker",
+    "mehr Ballaststoffe (12,1 statt 0 g)"
+   ]
+  },
+  {
+   "a": "42405245",
+   "b": "4058172528705",
+   "sub": "nektar",
+   "why": [
+    "ohne zugesetzten Zucker",
+    "99 % weniger Salz (0,01 statt 1 g)"
+   ]
+  }
+ ],
+ "preise": "2026-12-28"
+}
